@@ -17,3 +17,26 @@ A View is that part of the application that represents the presentation of data.
 
 ### Controller
 The Controller is the part of the application that handles the user interaction. The controller interprets the user's mouse and keyboard inputs, informing the model and the view to change as appropriate.
+
+
+
+## main.dart File 
+
+`
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await dotenv.load(fileName: "assets/config/.env");
+  sharedPreferences = await SharedPreferences.getInstance();
+  await initServices();
+  await LocalStorage().saveAppData();
+  runApp(const MyApp());
+}
+
+
+`
+
+
+
+
+
+
