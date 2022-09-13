@@ -18,22 +18,38 @@ The Controller is the part of the application that handles the user interaction.
 
 
 
-## main Function 
+## Local Database Class and methods
 
+You can find the file in 
+  lib/data/local_databse.dart
+
+Class method and use 
+The variable act as a flag to check if the data is available or not in our local file storage
 ```dart
-Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  await dotenv.load(fileName: "assets/config/.env");
-  sharedPreferences = await SharedPreferences.getInstance();
-  await initServices();
-  await LocalStorage().saveAppData();
-  runApp(const MyApp());
-}
+bool isForcasteAvailable;
+bool isWeatherAvailable
+```
+Save data from the API in the Local Database
+```dart
+  saveAppData()
+```
+
+load  **forecast ** data from the local database.
+```dart
+getForcastFromStorage()
 
 ```
 
+load  **Weather** data from the local database.
+```dart
+getWeatherDataFromStorage()
 
+```
 
-
+The Function will run a loop and save each city's data into our local database so we can use it later if the internet got disconnected 
+```dart
+_saveAllForcastData()
+_saveAllWeatherData()
+```
 
 
