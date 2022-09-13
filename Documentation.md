@@ -52,4 +52,75 @@ _saveAllForcastData()
 _saveAllWeatherData()
 ```
 
+## Tour Class 
+
+```dart
+Tour ()
+```
+Tour Class contains the blueprint of our app data. The class has all the required fields for our city
+
+
+# Modules
+In this folder, we have all our App modules and their separate logic
+
+## Current Weather
+This module contains the logic and UI of the city's Current Weather 
+
+### Model
+ The model is an auto-generated  boilerplate code by using the plugin [Json to Dart](https://plugins.jetbrains.com/plugin/12562-jsontodart-json-to-dart-)
+ 
+```dart
+CurrentWeatherModel (){}
+
+```
+
+### Controller
+ The controller inheritance the properties of GetxServices and contain 2 methods
+ 
+```dart
+class CurrentWeatherController extends GetxService ```
+the function checks if the internet connection is available the fetch data from the API If not then load data from the local storage
+
+```dart
+weatherData();
+```
+
+the function Fetch live data from the API and also updates the Local database
+```dart
+getCityDataFromAPI();
+```
+
+
+
+## SevenDay Forecast
+
+This module contains the logic and UI of the city's Weather Forecast
+
+
+### Model
+ The model is an auto-generated  boilerplate code by using the plugin [Json to Dart](https://plugins.jetbrains.com/plugin/12562-jsontodart-json-to-dart-)
+ 
+```dart
+SevenDayForcastModel(){}
+
+```
+
+### Controller
+ The controller inheritance the properties of GetxServices and contain 2 methods
+ 
+```dart
+class SevenDayForcasteService extends GetxService```
+
+the function checks if the internet connection is available the fetch data from the API If not then load data from the local storage
+
+```dart
+forCasteData();
+```
+
+the function Fetch live data from the API and also updates the Local database
+```dart
+getForcastFromAPI();
+```
+
+
 
