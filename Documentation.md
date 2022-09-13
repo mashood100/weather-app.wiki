@@ -6,8 +6,6 @@ The App build by using the MVC pattern.
 ![](https://www.cybermedian.com/wp-content/uploads/2022/02/img_6212df40ef951.png) 
 
 
-### Controller
-The Controller is the part of the application that handles the user interaction. The controller interprets the user's mouse and keyboard inputs, informing the model and the view to change as appropriate.
 
 ### Model
 The model component stores data and its related logic. It represents data that is being transferred between controller components or any other related business logic. For example, a Controller object will retrieve the customer info from the database. It manipulates data and sends back to the database or uses it to render the same data.
@@ -20,9 +18,9 @@ The Controller is the part of the application that handles the user interaction.
 
 
 
-## main.dart File 
+## main Function 
 
-`
+```dart
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await dotenv.load(fileName: "assets/config/.env");
@@ -32,8 +30,7 @@ Future<void> main() async {
   runApp(const MyApp());
 }
 
-
-`
+```
 
 
 
