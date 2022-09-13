@@ -78,7 +78,9 @@ CurrentWeatherModel (){}
  The controller inheritance the properties of GetxServices and contain 2 methods
  
 ```dart
-class CurrentWeatherController extends GetxService ```
+class CurrentWeatherController extends GetxService 
+
+```
 the function checks if the internet connection is available the fetch data from the API If not then load data from the local storage
 
 ```dart
@@ -109,7 +111,9 @@ SevenDayForcastModel(){}
  The controller inheritance the properties of GetxServices and contain 2 methods
  
 ```dart
-class SevenDayForcasteService extends GetxService```
+class SevenDayForcasteService extends GetxService
+
+```
 
 the function checks if the internet connection is available the fetch data from the API If not then load data from the local storage
 
